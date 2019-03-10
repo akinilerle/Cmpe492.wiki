@@ -5,3 +5,4 @@
 * [Docker](https://www.docker.com)
 * [Lombok](https://projectlombok.org)
 * [Swagger](https://swagger.io)
+* [Zemberek NLP](https://github.com/ahmetaa/zemberek-nlp)
