@@ -6,3 +6,9 @@
 * [Lombok](https://projectlombok.org)
 * [Swagger](https://swagger.io)
 * [Zemberek NLP](https://github.com/ahmetaa/zemberek-nlp)
+
+* [JavaScript](https://www.javascript.com)
+* [JavaScript](https://www.javascript.com)
+* [JavaScript](https://www.javascript.com)
+
+https://www.npmjs.com
