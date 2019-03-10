@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/akinilerle/Cmpe492/master/media/architectural-diagram.png)
