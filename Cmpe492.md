@@ -1,0 +1,34 @@
+A tool for checking the quality of user stories in Turkish.
+
+### Quality Metrics
+A user story should be:
+* Minimal
+There should not be additional notes about the story. Violating Example: "Bir sistem yöneticisi olarak, şifreleri sıfırlamak istiyorum. Not: yeni şifre rastgele oluşturulmalı ve mail olarak yollanmalı."
+
+* Unambiguous
+The user story should be clear. Violating Example: "Bir kullanıcı olarak, bir profil eklediğim içeriği değiştirebilmek istiyorum."
+
+* A Full Sentence
+The user story should be a full sentence without syntactic errors. It should have a subject and a verb. Violating Example: "Şifrelerin hashlenmesi"
+
+* Atomic
+The story should have one verb and it should not contain any conjunction words.  Violating Example: "Kullanıcı olarak, ödememi kredi kartı ile, EFT ile veya kapıda ödeyerek yapmak istiyorum."
+
+* Unique
+A requirement should have only one user story.
+
+* Well Formed
+The story should follow one of the given user story templates: 
+
+- "Bir \<ROL\> olarak, \<ISTEK\> istiyorum. [Böylece, <SEBEP>]".
+  
+- "Bir \<ROL\> olarak,[ \<SEBEP\> için,] \<ISTEK\> istiyorum.". 
+
+Violating Example: "Bir kullanıcı olarak, yeni mail geldiğinde bildirim almalıyım."
+
+* Uniform
+All of the user stories should follow the same template.
+ 
+
+* Independent
+Another user story should not be referenced.

@@ -1,1 +1,0 @@
-Welcome to the Cmpe492 wiki!
